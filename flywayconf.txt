@@ -1,0 +1,5 @@
+flyway.url=jdbc:postgresql://localhost:5434/db_productos
+flyway.user=postgres
+flyway.password=admin123
+flyway.schemas=public
+flyway.locations=filesystem:sql
